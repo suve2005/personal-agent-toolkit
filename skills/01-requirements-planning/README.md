@@ -1,3 +1,15 @@
 # 01 Requirements Planning
 
-Add requirements-planning skills and guidance here.
+| Skill | Description | Source | Usage / dependencies |
+|---|---|---|---|
+| [`grill-me`](./grill-me/) | A relentless interview to sharpen a plan or design. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) | User-invoked; model invocation disabled. |
+| [`grill-with-docs`](./grill-with-docs/) | A relentless interview that sharpens a plan or design while creating ADR and glossary documents. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs) | User-invoked; model invocation disabled. |
+| [`to-spec`](./to-spec/) | Synthesizes the current conversation into a spec and publishes it to the configured issue tracker. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec) | Requires issue-tracker configuration and triage-label vocabulary; model invocation disabled. |
+| [`to-tickets`](./to-tickets/) | Breaks a plan, spec, or conversation into tracer-bullet tickets with blocking edges. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets) | Requires issue-tracker configuration; model invocation disabled. |
+| [`triage`](./triage/) | Moves issues and external PRs through triage states and writes agent-ready briefs. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/triage) | Includes `AGENT-BRIEF.md` and `OUT-OF-SCOPE.md` supporting references. |
+| [`wayfinder`](./wayfinder/) | Plans large chunks of work as decision tickets and resolves them incrementally. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/wayfinder) | Requires issue-tracker configuration; model invocation disabled. |
+| [`sharpen`](./sharpen/) | Rewrites a task prompt to make it deeper and more actionable without making it bigger. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/sharpen) | User-invoked prompt refinement; complements the interview-based `grill-me`. |
+| [`idea-refine`](./idea-refine/) | Expands, evaluates, and converges a rough idea into a one-page proposal. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/idea-refine) | Includes `scripts/idea-refine.sh` to initialize `docs/ideas`; script is not run during integration. |
+| [`constraint-driven-development`](./constraint-driven-development/) | Defines a project quality bar and protects it with mechanical checks. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/constraint-driven-development) | Includes `references/floor-guard.md` and a Node quality-gate script. |
+
+Matt Pocock skills retain their upstream MIT licence and attribution; see [`LICENSE-MATT-POCOCK.txt`](../LICENSE-MATT-POCOCK.txt). Pstack and Addy skills retain their upstream MIT licences and attribution; see [`LICENSE-PSTACK.txt`](../LICENSE-PSTACK.txt) and [`LICENSE-ADDY-OSMANI.txt`](../LICENSE-ADDY-OSMANI.txt).

@@ -1,3 +1,13 @@
 # 06 Testing and Verification
 
-Add testing and verification skills and guidance here.
+| Skill | Description | Source | Usage / dependencies |
+|---|---|---|---|
+| [`tdd`](./tdd/) | Test-driven development for feature work and bug fixes. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd) | Includes `mocking.md` and `tests.md` supporting references. |
+| [`code-review`](./code-review/) | Reviews changes against repository standards and the originating issue or spec. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review) | Runs standards and spec review axes side by side; uses repository coding standards and contribution guidance when present. |
+| [`benchmark-checklist`](./benchmark-checklist/) | Vets a performance measurement for its limiter, errors, repeatability, and end-to-end relevance. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/benchmark-checklist) | Uses profiling tools; upstream mentions Linux `nproc`, which needs a macOS equivalent such as `sysctl -n hw.ncpu`. |
+| [`principle-explain-the-number`](./principle-explain-the-number/) | Requires evidence for what a measured number represents before reporting or acting on it. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-explain-the-number) | Links to the Pstack `benchmark-checklist` skill. |
+| [`principle-prove-it-works`](./principle-prove-it-works/) | Verifies the real artifact instead of relying on proxies or self-reports. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-prove-it-works) | General completion verification principle. |
+| [`doubt-driven-development`](./doubt-driven-development/) | Challenges in-flight claims and retains only findings supported by verification. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development) | Uses the shared orchestration-patterns reference and requires subagent capability. |
+| [`browser-testing-with-devtools`](./browser-testing-with-devtools/) | Verifies browser behavior through live DOM, console, network, and performance data. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/browser-testing-with-devtools) | Requires Chrome DevTools MCP; this integration does not configure MCP. |
+
+Matt Pocock skills retain their upstream MIT licence and attribution; see [`LICENSE-MATT-POCOCK.txt`](../LICENSE-MATT-POCOCK.txt). Pstack and Addy skills retain their upstream MIT licences and attribution; see [`LICENSE-PSTACK.txt`](../LICENSE-PSTACK.txt) and [`LICENSE-ADDY-OSMANI.txt`](../LICENSE-ADDY-OSMANI.txt).

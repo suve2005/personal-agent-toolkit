@@ -1,3 +1,16 @@
 # 03 Software Engineering
 
-Add software-engineering skills and guidance here.
+| Skill | Description | Source | Usage / dependencies |
+|---|---|---|---|
+| [`implement`](./implement/) | Implements a piece of work from a spec or set of tickets. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement) | Model invocation disabled. |
+| [`implement-spec`](./implement-spec/) | Implements the result of `to-spec` and `to-tickets` in code. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) | Designed to follow the spec and ticket workflow; model invocation disabled. |
+| [`prototype`](./prototype/) | Builds a throwaway prototype to evaluate a state model, logic, or UI. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype) | Includes `LOGIC.md` and `UI.md` supporting references. |
+| [`principle-make-operations-idempotent`](./principle-make-operations-idempotent/) | Makes commands and retryable operations converge after crashes or restarts. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-make-operations-idempotent) | Principle skill for lifecycle steps and processing loops. |
+| [`principle-sequence-verifiable-units`](./principle-sequence-verifiable-units/) | Breaks multi-step work into units verified before moving on. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-sequence-verifiable-units) | Useful for migrations, sweeps, and stacked changes. |
+| [`principle-subtract-before-you-add`](./principle-subtract-before-you-add/) | Removes redundant complexity before adding new structure. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-subtract-before-you-add) | Complements behavior-preserving simplification. |
+| [`incremental-implementation`](./incremental-implementation/) | Implements and verifies small slices with safe defaults, feature flags, and rollback thinking. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/incremental-implementation) | Refers to the shared Definition of Done checklist. |
+| [`source-driven-development`](./source-driven-development/) | Grounds framework and library decisions in primary documentation. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/source-driven-development) | Requires access to authoritative sources when making external API/framework claims. |
+| [`code-simplification`](./code-simplification/) | Simplifies working code while preserving exact behavior. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/code-simplification) | Focuses on behavior-preserving cleanup. |
+| [`deprecation-and-migration`](./deprecation-and-migration/) | Plans safe removal or migration of systems, APIs, and schemas. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/deprecation-and-migration) | Mentions the optional `migrate-check` CLI. |
+
+Matt Pocock skills retain their upstream MIT licence and attribution; see [`LICENSE-MATT-POCOCK.txt`](../LICENSE-MATT-POCOCK.txt). Pstack and Addy skills retain their upstream MIT licences and attribution; see [`LICENSE-PSTACK.txt`](../LICENSE-PSTACK.txt) and [`LICENSE-ADDY-OSMANI.txt`](../LICENSE-ADDY-OSMANI.txt).

@@ -1,3 +1,16 @@
 # 02 Architecture Design
 
-Add architecture-design skills and guidance here.
+| Skill | Description | Source | Usage / dependencies |
+|---|---|---|---|
+| [`codebase-design`](./codebase-design/) | Provides shared vocabulary for designing deep modules and improving module interfaces. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) | Includes `DEEPENING.md` and `DESIGN-IT-TWICE.md`. |
+| [`domain-modeling`](./domain-modeling/) | Builds and sharpens a project's domain model, terminology, ADRs, and glossary. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) | Includes ADR and glossary format references. |
+| [`improve-codebase-architecture`](./improve-codebase-architecture/) | Scans for deepening opportunities and presents findings in a visual HTML report. | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture) | Includes `HTML-REPORT.md`; model invocation disabled. |
+| [`how`](./how/) | Explains subsystem architecture, runtime flow, ownership, and layering. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/how) | Requests a read-only Task/subagent; availability depends on the agent host. |
+| [`why`](./why/) | Traces design rationale through commits and PR discussions, distinguishing evidence from inference. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/why) | Uses Git history and, when available, issue/PR context. |
+| [`blast-radius`](./blast-radius/) | Finds what a change could affect beyond its diff and seeks runtime proof for safety claims. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/blast-radius) | Evidence-oriented impact analysis. |
+| [`principle-boundary-discipline`](./principle-boundary-discipline/) | Validates and narrows data at system boundaries while keeping internal logic pure. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-boundary-discipline) | Principle skill; focuses on CLI/config/network/API boundaries. |
+| [`principle-type-system-discipline`](./principle-type-system-discipline/) | Uses types to encode invariants and parse external data at boundaries. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-type-system-discipline) | The optional TypeScript syntax companion is not copied. |
+| [`principle-separate-before-serializing-shared-state`](./principle-separate-before-serializing-shared-state/) | Avoids shared concurrent writes before introducing coordination. | [Pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/principle-separate-before-serializing-shared-state) | Principle skill for concurrency and shared state. |
+| [`api-and-interface-design`](./api-and-interface-design/) | Designs contracts, interfaces, error behavior, and compatibility before implementation. | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design) | Complements deep-module design with contract and compatibility concerns. |
+
+Matt Pocock skills retain their upstream MIT licence and attribution; see [`LICENSE-MATT-POCOCK.txt`](../LICENSE-MATT-POCOCK.txt). Pstack and Addy skills retain their upstream MIT licences and attribution; see [`LICENSE-PSTACK.txt`](../LICENSE-PSTACK.txt) and [`LICENSE-ADDY-OSMANI.txt`](../LICENSE-ADDY-OSMANI.txt).
